@@ -1,5 +1,18 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Executables
+max_finder
+
+# Output files
+*.txt
+!*.txt
+output_*.txt
+
+# Logs and temp files
 *.tmp
-tmp.*/
+*.log
 ```
