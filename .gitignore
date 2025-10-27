@@ -1,34 +1,9 @@
 ```
-# Temporary Haskell files
-tmp.*.hs
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Compiled Haskell files
-*.o
-*.hi
-*.chi
-*.chs.h
-*.dyn_o
-*.dyn_hi
-
-# Cabal/Distribution artifacts
-dist/
-dist-newstyle/
-cabal-dev/
-*.cabal.project.local
-cabal.project.local~
-
-# Stack artifacts
-.stack-work/
-.stack/
-stack.yaml.lock
-
-# HIE files
-.hie
-*.hie
-
-# GHC environment files
-.ghc.environment.*
-
-# HLS (Haskell Language Server) cache
-.hls/
+# Configuration files
+db_config_*.ini
 ```
