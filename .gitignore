@@ -1,9 +1,3 @@
 ```
-# Backup and temporary files
-*.bak.*
-backup_script_*.sh
-*.tmp
-
-# Test files
-test_file.txt.bak.*
+# SQL files are source code - not ignoring them
 ```
