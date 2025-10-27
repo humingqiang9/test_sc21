@@ -1,3 +1,16 @@
-```go
+```
+# VBA specific ignores
+*.vba.bak
+*.vba~
+
+# Backup and temp files
+*.bak
+*.tmp
+*~
+```
+
+Wait, let me reconsider - the VBA files in the changes appear to be actual source files, not build artifacts or temp files. Since they are .vba files (source code), they should not be ignored.
+
+```
 
 ```
