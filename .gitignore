@@ -1,6 +1,14 @@
 ```
-# Temporary/Generated files
-fibonacci_*.js
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
+
+# Dependencies
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -11,4 +19,8 @@ fibonacci_*.js
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
 ```
