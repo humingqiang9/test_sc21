@@ -1,4 +1,31 @@
 ```
-# CI/CD
-.github/
+# PHP-specific ignores
+*.php~
+*.php.bak
+*.php.swp
+
+# Temporary and backup files
+*.tmp
+*.bak
+*~
+.swp
+.swo
+
+# Environment and config
+.env
+.env.local
+.env.*
+
+# Logs
+*.log
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
 ```
