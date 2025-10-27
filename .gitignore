@@ -1,1 +1,7 @@
-Nothing to ignore - the added file `sumFunction_12345.js` is a source code file that should be tracked in version control. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Shell script backup/swap files
+*.sh.swp
+*.sh.swo
+e76bbbedd3b2.sh.swp
+e76bbbedd3b2.sh.swo
+```
