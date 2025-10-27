@@ -1,1 +1,34 @@
-(empty)
+```
+# Temporary Haskell files
+tmp.*.hs
+
+# Compiled Haskell files
+*.o
+*.hi
+*.chi
+*.chs.h
+*.dyn_o
+*.dyn_hi
+
+# Cabal/Distribution artifacts
+dist/
+dist-newstyle/
+cabal-dev/
+*.cabal.project.local
+cabal.project.local~
+
+# Stack artifacts
+.stack-work/
+.stack/
+stack.yaml.lock
+
+# HIE files
+.hie
+*.hie
+
+# GHC environment files
+.ghc.environment.*
+
+# HLS (Haskell Language Server) cache
+.hls/
+```
