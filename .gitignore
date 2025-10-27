@@ -1,15 +1,46 @@
 ```
-# Compiled and build artifacts
-*.ex
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if generated)
+*.ini
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-# Environment
-.env
-.env.local
-.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+pip-log.txt
+pipenv.lock
+
+# Build artifacts
+dist/
+build/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.coverage
+htmlcov/
+coverage/
+target/
+.gradle/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
