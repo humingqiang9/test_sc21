@@ -1,45 +1,52 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
-*.o
-*.obj
-dist/
-build/
-target/
-# Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-zig*/
+*.css.map
+*.css.gz
+*.css.br
+
+# Cache directories
+.cache/
+.node_cache/
+
 # Logs and temp files
 *.log
 *.tmp
-*.swp
+*.temp
+
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
+
 # Editors
 .vscode/
 .idea/
 *.swp
 *.swo
-# System files
-.DS_Store
-Thumbs.db
-# Coverage
+
+# Dependencies
+node_modules/
+bower_components/
+
+# Build outputs
+dist/
+build/
 coverage/
 htmlcov/
-.coverage
+target/
+.gradle/
+
 # Python specific
-*.pyc
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
-# Compressed files
+*.so
+*.egg-info/
+.eggs/
+
+# Compression files
 *.zip
 *.gz
 *.tar
