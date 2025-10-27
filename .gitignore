@@ -1,11 +1,17 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
+# Ruby specific
+*.gem
+*.rbc
+.bundle/
+InstalledFiles
+pkg/
+*.gemspec
+Gemfile.lock
 
-# Assembly-related
-*.asm~
+# Environment
+.env
+.env.local
+.env.*
 
 # Logs and temp files
 *.log
@@ -16,8 +22,7 @@
 .vscode/
 .idea/
 
-# Environment
-.env
-.env.local
-.env.*
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
