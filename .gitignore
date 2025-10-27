@@ -1,3 +1,4 @@
 ```
-# SQL query files are source code - no ignores needed for this change list
+# Compiled and build artifacts
+*.fs
 ```
