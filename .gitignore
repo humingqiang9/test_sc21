@@ -1,14 +1,1 @@
-```
-# Temporary/Generated files
-fibonacci_*.js
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file `sine_plot_vq9mycp1.m` appears to be a MATLAB source file (`.m` extension), which is source code that should be tracked in version control.
