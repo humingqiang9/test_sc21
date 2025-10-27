@@ -1,1 +1,35 @@
-(empty)
+```
+# Compiled and build artifacts
+*.rds
+*.RData
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
+
+# Dependencies
+.Rprofile
+.Rproj.user/
+.Rhistory
+.Rapp.history
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# R-specific
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata/
+```
