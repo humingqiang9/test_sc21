@@ -1,24 +1,41 @@
 ```
 # Compiled and build artifacts
-*.plc
+*.dart.js
+*.js
+*.map
+build/
+*.a
+*.dll
+*.dylib
+*.exe
+*.o
+*.obj
+*.so
+*.out
 
 # Dependencies
-julia-*/
-zig*/
+pubspec.lock
+.packages
+.dart_tool/
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
 # Environment
 .env
 .env.local
 *.env.*
-
-# Editors
-.vscode/
-.idea/
 
 # Coverage
 coverage/
