@@ -1,16 +1,1 @@
-```
-# VBA specific ignores
-*.vba.bak
-*.vba~
-
-# Backup and temp files
-*.bak
-*.tmp
-*~
-```
-
-Wait, let me reconsider - the VBA files in the changes appear to be actual source files, not build artifacts or temp files. Since they are .vba files (source code), they should not be ignored.
-
-```
-
-```
+(image_processor.py is a source file, 7n6kb1zfxe.jpg is an image file - neither should be ignored)
