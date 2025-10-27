@@ -1,15 +1,15 @@
 ```
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
 *.out
-*.ali
 
 # Dependencies
-*.lib
-*.a
-*.so
-*.dll
+.venv/
+venv/
+node_modules/
 
 # Logs and temp files
 *.log
@@ -24,58 +24,20 @@
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Build directories
-build/
-dist/
-target/
+# Coverage
+.coverage
+coverage/
+htmlcov/
 
 # Python specific
-__pycache__/
-*.pyc
-*.pyo
-.Python
-
-# Node.js specific
-node_modules/
-
-# Java specific
-*.class
-*.jar
-*.war
-*.ear
-*.jmod
-
-# C/C++ specific
-*.exe
-*.out
-*.a
+*.py[cod]
+*$py.class
 *.so
-*.dylib
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-
-# System files
-.DS_Store
-Thumbs.db
+.Python
+*.egg-info/
+.egg-info/
+dist/
+build/
+*.egg
 ```
