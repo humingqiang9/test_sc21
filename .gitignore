@@ -1,1 +1,12 @@
-Nothing should be ignored based on the provided file changes. The added file 'Point_12345.swift' is a source code file that should be tracked in version control.
+```
+# Temporary files
+*.txt
+*.tmp
+
+# PowerShell/Python artifacts
+*.pyc
+__pycache__/
+
+# Logs
+*.log
+```
