@@ -1,1 +1,56 @@
-Nothing should be ignored based on the provided file changes. The added file 'family_facts.pl' is a source code file (.pl extension indicates Perl) and does not fall into any of the categories that should be ignored (no build artifacts, dependencies, temp files, etc. are present in the changes).
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.pdf
+*.dvi
+*.ps
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex.bak
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swo
+*.swn
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage and testing
+coverage/
+htmlcov/
+.coverage
+*.coverage
+
+# Cache directories
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+.tox/
+```
