@@ -1,27 +1,25 @@
-```
-# Build artifacts
-*.zig.cache/
-zig-cache/
-zig-out/
+```elixir
+# Compiled and build artifacts
+*.beam
+*.ez
 *.o
 *.obj
-*.a
-*.lib
-*.so
-*.dll
-*.exe
+_ebuild/
+_build/
 
-# Temp files
-*.tmp
-*temp_*.zig
+# Dependencies
+deps/
+mix.lock
 
-# Logs
+# Logs and temp files
 *.log
+*.tmp
+*.swp
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
@@ -29,21 +27,11 @@ zig-out/
 *.swp
 *.swo
 
-# Coverage
-coverage/
-htmlcov/
+# Test coverage
+cover/
 .coverage
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-*.egg-info/
-dist/
-build/
-target/
-.gradle/
-.mypy_cache/
-.pytest_cache/
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
