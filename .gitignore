@@ -1,1 +1,18 @@
-(numbers_loop.f90 is a source code file, so no files in the changes need to be ignored)
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.idx
+*.ind
+*.ilg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
