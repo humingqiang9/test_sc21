@@ -1,10 +1,4 @@
 ```
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-
-# Test files
-*.pyc
+# Protocol buffer files
+*.proto
 ```
