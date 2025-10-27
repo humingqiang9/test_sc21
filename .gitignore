@@ -1,7 +1,53 @@
 ```
-# Shell script backup/swap files
-*.sh.swp
-*.sh.swo
-e76bbbedd3b2.sh.swp
-e76bbbedd3b2.sh.swo
+# XML files
+*.xml
+
+# Backup/config files
+*~
+*.bak
+*.backup
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+target/
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
 ```
