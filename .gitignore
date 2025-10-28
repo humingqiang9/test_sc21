@@ -1,29 +1,4 @@
 ```
-# Elixir compiled files
-*.beam
-
-# Elixir specific directories
-ebin/
-_build/
-deps/
-
-# Environment and temp files
-.env
-.env.local
-*.tmp
-*.log
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Coverage and testing
-cover/
-.coverage
+# Compiled and build artifacts
+*.fs
 ```
