@@ -1,13 +1,1 @@
-```bash
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
-```
+Nothing should be ignored based on the provided file changes. The added file 'sine_plot.m' is a source code file (MATLAB/Octave script) and should not be added to .gitignore.
