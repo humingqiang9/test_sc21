@@ -1,3 +1,35 @@
 ```
-*.sql
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.part.js
+*.dill
+*.cache
+
+# Dependencies
+.pub/
+.packages
+build/
+.dart_tool/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
