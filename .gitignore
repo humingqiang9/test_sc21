@@ -1,72 +1,41 @@
 ```
-# Compiled and build artifacts
+# Vue.js/JavaScript build artifacts
+dist/
+build/
+*.js.map
 *.css.map
-*.css.gz
-*.css.br
+*.min.js
+*.min.css
 
-# Cache directories
-.cache/
-.node_cache/
+# Dependencies
+node_modules/
 
-# Logs and temp files
-*.log
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 *.tmp
-*.temp
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
 .env.*
 
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependencies
-node_modules/
-bower_components/
-
-# Build outputs
-dist/
-build/
+# Coverage reports
 coverage/
 htmlcov/
-target/
-.gradle/
+*.coverage
 
-# Python specific
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-.eggs/
-
-# Compression files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
+# Distribution / packaging
 *.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.zip
+*.tgz
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
