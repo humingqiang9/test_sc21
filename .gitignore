@@ -1,1 +1,7 @@
-(empty)
+```
+# GraphQL files
+*.graphql
+
+# If this is a generated file, ignore it
+tByLrOM4yOvR3Mxp.graphql
+```
