@@ -1,1 +1,29 @@
-Nothing should be ignored based on the provided file changes. The added files (mysql_conn_1800.php, mysql_connect.php) are source code files that should be tracked in version control.
+```
+# R-specific ignores
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rprofile
+.Rapp.history
+.Rbuildignore
+*.rds
+*.rda
+*.rdata
+
+# Dependencies
+renv/
+packrat/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.Renviron
+.Rprofile
+
+# System files
+.DS_Store
+Thumbs.db
+```
