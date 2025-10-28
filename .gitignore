@@ -1,5 +1,8 @@
 ```
 # Temporary files
 *.tmp
-tmp.*/
+tmp.*
+
+# Protobuf files
+*.proto
 ```
