@@ -1,4 +1,1 @@
-```toml
-# Configuration files
-*.toml
-```
+(barplot_script.r is a source file, so no .gitignore rules needed)
