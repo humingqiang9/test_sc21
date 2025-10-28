@@ -1,1 +1,5 @@
-Nothing needs to be added to .gitignore for this change list. The added file `get_processes.ps1` is a PowerShell script file, which is source code and should not be ignored. There are no build artifacts, dependencies, or temporary files in the changes.
+(data_fetch_service_abc123.ts is a source file, so no .gitignore rules needed)
+
+```ts
+
+```
