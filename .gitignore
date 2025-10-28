@@ -1,1 +1,47 @@
-Nothing to ignore - the change list contains only a source code file (.asm) which should not be ignored.
+```
+# R-specific files
+*.rds
+*.RData
+*.Rhistory
+*.Rproj.user/
+.Rproj.user/
+Rplots.pdf
+
+# Compiled/build artifacts
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+
+# Dependencies
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+```
