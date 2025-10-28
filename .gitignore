@@ -1,3 +1,83 @@
 ```
-# GraphQL schema files should not be ignored as they are source files
+# Assembly build artifacts
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+
+# Common build directories
+build/
+dist/
+target/
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Python artifacts (if any)
+__pycache__/
+*.pyc
+*.pyo
+
+# Node.js (if any)
+node_modules/
+
+# Java (if any)
+*.class
+*.jar
+*.war
+*.ear
+target/
+.gradle/
+
+# C/C++ (if any)
+*.a
+*.so
+*.dylib
+*.dll
+*.lib
+*.obj
+*.o
+*.out
+*.exe
+*.bin
+*.elf
+
+# Compression files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
 ```
