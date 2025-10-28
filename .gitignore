@@ -1,18 +1,7 @@
 ```
-# Compiled and build artifacts
-*.php~
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
+# Temporary files
 *.tmp
-*.swp
 
-# Editors
-.vscode/
-.idea/
+# Random generated files
+orderStatus_vbu539qr.ts
 ```
