@@ -1,4 +1,12 @@
 ```
 # Compiled and build artifacts
-*.cr
+*.ex~
+
+# Editor/IDE files
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
 ```
