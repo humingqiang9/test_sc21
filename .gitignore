@@ -1,4 +1,1 @@
-```
-# XML files
-*.xml
-```
+Nothing to output - the change list contains only a single Ruby source file (.rb) which should not be ignored.
