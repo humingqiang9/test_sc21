@@ -1,46 +1,39 @@
 ```
-# Environment files
+# Kubernetes/OpenShift deployment files
+*.yaml
+*.yml
+
+# If this is a Node.js project (based on deployment file name)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment variables
 .env
 .env.local
-*.env.*
+*.env
 
-# Configuration files (if generated)
-*.ini
-
-# Logs and temp files
+# Logs
 *.log
-*.tmp
-*.swp
 
-# Editors
+# Temporary files
+*.tmp
+*.temp
+
+# Editor/IDE files
 .vscode/
 .idea/
-
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-pip-log.txt
-pipenv.lock
-
-# Build artifacts
-dist/
-build/
-*.pyc
-*.pyo
-*.pyd
-*.so
-*.egg-info/
-.coverage
-htmlcov/
-coverage/
-target/
-.gradle/
+*.swp
+*.swo
 
 # OS generated files
 .DS_Store
 Thumbs.db
+
+# Build artifacts (if any Node.js build process)
+dist/
+build/
+coverage/
+.nyc_output/
 ```
