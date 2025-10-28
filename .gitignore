@@ -1,3 +1,12 @@
 ```
-greeting.go
+# Compiled and build artifacts
+*.o
+*.obj
+*.asm
+# Executables
+test_add
+# Logs and temp files
+*.log
+*.tmp
+*.swp
 ```
