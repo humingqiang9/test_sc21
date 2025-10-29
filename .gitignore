@@ -1,5 +1,4 @@
 ```
-# Zig toolchain
-zig-*/
+# Compiled and build artifacts
+*.cr
 ```
-zig.tar.xz
