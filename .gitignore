@@ -1,29 +1,10 @@
 ```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
+# Zig build artifacts
+.zig-cache/
+*.o
+*.*
+
+# Executables
+*.exe
 *.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.pdf
-*.dvi
-*.ps
-*.fdb_latexmk
-*.fls
-*.synctex.gz
-*.synctex(busy)
-*.tex.backup
-*~
-```
-
-Wait, I need to reconsider this. The file `latex_document.tex` is a source file, not a build artifact. Based on rule #6, if the change list contains only source files (like `.tex`), I should output nothing.
-
-```
-
 ```
