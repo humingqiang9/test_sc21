@@ -1,47 +1,42 @@
 ```
-# R-specific files
-*.rds
-*.RData
-*.Rhistory
-*.Rproj.user/
-.Rproj.user/
-Rplots.pdf
-
-# Compiled/build artifacts
+# Compiled and build artifacts
 *.o
 *.obj
-*.so
-*.dll
-*.exe
+*.mex*
+*.class
+*.pyc
+__pycache__/
 
 # Dependencies
+node_modules/
 venv/
 .venv/
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
+.env
+.env.local
+*.env.*
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment files
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 
 # Coverage reports
 coverage/
 htmlcov/
 .coverage
 
-# System files
-.DS_Store
-Thumbs.db
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.whl
+*.egg
 ```
