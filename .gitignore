@@ -1,5 +1,4 @@
 ```
-# Zig toolchain
-zig-*/
+# CI/CD
+.github/
 ```
-zig.tar.xz
