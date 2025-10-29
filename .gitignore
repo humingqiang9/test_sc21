@@ -1,19 +1,8 @@
 ```
-# Compiled and build artifacts
-*.o
-*.obj
-*.out
-# Dependencies
-vendor/
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-# Environment
-.env
-.env.local
-*.env.*
-# Editors
-.vscode/
-.idea/
+# Kubernetes/Docker related
+*.yaml
+*.yml
+
+# Keep the generated deployment file out of version control
+nginx-deployment-*.yaml
 ```
