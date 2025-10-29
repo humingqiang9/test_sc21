@@ -1,8 +1,78 @@
 ```
-# Zig compiler distribution
-zig-linux-x86_64-0.13.0/
+# Environment files
+*.env
+*.env.*
+.env.local
 
-# Compressed archives
+# Configuration files with specific patterns
+config_*.xml
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Editor/IDE files
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+dist/
+build/
+*.o
+*.obj
+*.so
+*.a
+*.dll
+*.exe
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+.env
+.env.*
+target/
+.gradle/
+.mypy_cache/
+.pytest_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
 *.tar.xz
-
+*.tar.zst
 ```
