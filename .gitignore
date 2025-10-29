@@ -1,9 +1,4 @@
 ```
-# Environment files
-.env
-.env.local
-*.env.*
-
-# Configuration files
-db_config_*.ini
+*.txt
+swap_result_*.txt
 ```
