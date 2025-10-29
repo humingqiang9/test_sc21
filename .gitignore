@@ -1,39 +1,7 @@
 ```
-# Kubernetes/OpenShift deployment files
-*.yaml
-*.yml
-
-# If this is a Node.js project (based on deployment file name)
-node_modules/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# Environment variables
-.env
-.env.local
-*.env
-
-# Logs
-*.log
-
 # Temporary files
 *.tmp
-*.temp
 
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Build artifacts (if any Node.js build process)
-dist/
-build/
-coverage/
-.nyc_output/
+# Backup files
+Makefile_*
 ```
