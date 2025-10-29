@@ -1,12 +1,9 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
+# Environment files
+.env
+.env.local
+*.env.*
 
-# Shell script artifacts
-*.sh.swp
-*.sh.swo
-
-# Logs
-*.log
+# Configuration files (if they follow common patterns)
+*.ini
 ```
