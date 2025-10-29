@@ -1,1 +1,1 @@
-*.lua
+Nothing needs to be added to .gitignore for this change list, as it only contains a single Kotlin source file (.kt) being added, which is source code that should be tracked in version control.
