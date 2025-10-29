@@ -1,5 +1,8 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Zig compiler distribution
+zig-linux-x86_64-0.13.0/
+
+# Compressed archives
+*.tar.xz
+
 ```
