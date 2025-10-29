@@ -1,47 +1,7 @@
-```groovy
-# Compiled and build artifacts
-*.class
-*.jar
-*.war
-*.ear
-*.groovy.class
-
-# Dependencies
-.gradle/
-build/
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Environment
-.env
-.env.local
-*.env.*
-
-# Editors
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Coverage and testing
-coverage/
-htmlcov/
-.coverage
-*.gcov
-*.profdata
-
-# System files
-.DS_Store
-Thumbs.db
 ```
+# SQL query files (if they are auto-generated)
+*.sql
 
-Wait, let me reconsider this. The added files are just `.groovy` source files, which are source code and should not be ignored. Let me check the rules again.
-
-The file changes contain only `.groovy` files (source code), not build artifacts or dependencies. According to rule #6, if the change list contains ONLY source files and NO build artifacts, dependencies, or temp files, I should output an EMPTY .gitignore.
-
-```groovy
-
+# If these are temporary/query cache files
+*query_*.sql
 ```
