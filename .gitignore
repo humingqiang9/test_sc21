@@ -1,8 +1,1 @@
-```
-# Temporary files
-*.tmp
-tmp.*
-
-# Protobuf files
-*.proto
-```
+Nothing should be ignored based on the provided file changes. The added file 'ancestry_relations.pl' appears to be a source code file (Prolog file) that should be tracked in version control.
