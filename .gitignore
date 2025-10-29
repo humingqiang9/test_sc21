@@ -1,6 +1,3 @@
 ```
-# R-specific ignores
-*.Rhistory
-*.RData
-.Rproj.user/
+# Configuration and source files only - no build artifacts, dependencies, or temp files to ignore
 ```
