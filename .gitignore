@@ -1,4 +1,4 @@
 ```
-*.txt
-swap_result_*.txt
+# Compiled and build artifacts
+*.r
 ```
