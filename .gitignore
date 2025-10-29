@@ -1,4 +1,38 @@
 ```
-# Compiled and build artifacts
-*.pp
+# Gradle
+.gradle/
+build/
+target/
+
+# Dependencies
+lib/
+
+# Kotlin
+*.class
+*.jar
+*.war
+*.ear
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
 ```
