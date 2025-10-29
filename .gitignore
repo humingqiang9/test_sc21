@@ -1,12 +1,22 @@
 ```
-# Temporary files
-*.txt
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+vendor/
+
+# Logs and temp files
+*.log
 *.tmp
 
-# PowerShell/Python artifacts
-*.pyc
-__pycache__/
+# Editors
+.vscode/
+.idea/
 
-# Logs
-*.log
+# Environment
+.env
+.env.local
+.env.*
 ```
