@@ -1,12 +1,29 @@
 ```
-# Temporary files
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+__pycache__/
+*.pyc
+*.pyo
+
+# Logs and temp files
+*.log
 *.tmp
-tmp.*
+*.swp
 
-# Markdown temporary files
-*.md.swp
-*.md~
+# Editors
+.vscode/
+.idea/
 
-# Random temporary markdown files
-tmp.*.md
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
