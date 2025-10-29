@@ -1,7 +1,33 @@
 ```
-# Temporary files
-*.tmp
+# TypeScript/JavaScript build artifacts
+*.js
+*.js.map
+*.tsbuildinfo
 
-# Backup files
-Makefile_*
+# Dependencies
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Coverage
+coverage/
+htmlcov/
+*.coverage
+
+# Build directories
+dist/
+build/
+target/
 ```
