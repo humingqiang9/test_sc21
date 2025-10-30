@@ -1,4 +1,1 @@
-```toml
-# Configuration files
-*.toml
-```
+Nothing to output - the added file 'hello_world_page.html' is a source code file and should not be ignored.
