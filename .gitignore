@@ -1,14 +1,9 @@
 ```
 # Compiled and build artifacts
-*.pyc
-__pycache__/
+*.mex*
 *.o
 *.obj
-
-# Dependencies
-.venv/
-venv/
-node_modules/
+*.out
 
 # Logs and temp files
 *.log
@@ -24,42 +19,64 @@ node_modules/
 .vscode/
 .idea/
 
+# OS generated files
+.DS_Store
+Thumbs.db
+
 # Coverage reports
 coverage/
 htmlcov/
 .coverage
 
 # Python specific
-*.pyc
 __pycache__/
+*.pyc
 *.pyo
 *.pyd
 .Python
-*.so
-
-# MyPy cache
-.mypy_cache/
-
-# Pytest cache
+env/
+venv/
+.venv/
+.venv.bak/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage.*
+.cache/
 .pytest_cache/
+.mypy_cache/
 
 # Distribution / packaging
 .Python
-*.so
-*.zip
-*.tar.gz
-*.whl
-dist/
 build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
 *.egg-info/
+.installed.cfg
+*.egg
 
 # IDE
 .vscode/
 .idea/
 *.swp
 *.swo
+*~
 
-# OS generated files
+# System
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 ```
