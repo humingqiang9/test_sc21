@@ -1,5 +1,5 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Temporary SQL files
+*.sql
+!insert_users.sql
 ```
