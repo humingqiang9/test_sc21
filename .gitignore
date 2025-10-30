@@ -1,4 +1,13 @@
 ```
 # Compiled and build artifacts
-*.pp
+*.html
+
+# Logs and temp files
+*.tmp
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
