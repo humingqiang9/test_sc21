@@ -1,1 +1,15 @@
-Nothing should be ignored based on the provided file changes. The only added file is `qvrdaw97fd.md`, which is a markdown file and should be tracked in version control.
+```
+# LaTeX build artifacts
+*.aux
+*.log
+*.toc
+*.lof
+*.lot
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+```
