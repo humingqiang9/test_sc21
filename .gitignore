@@ -1,9 +1,28 @@
 ```
-# Environment files
+# Dependencies
+node_modules/
+# Environment
 .env
 .env.local
-*.env.*
-
-# Configuration files
-db_config_*.ini
+.env.*
+# Logs
+*.log
+# Temporary files
+*.tmp
+*.swp
+# IDE
+.vscode/
+.idea/
+# Build artifacts
+dist/
+build/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+# System files
+.DS_Store
+Thumbs.db
 ```
