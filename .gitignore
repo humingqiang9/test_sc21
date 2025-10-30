@@ -1,5 +1,8 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Temporary files
+*.tmp
+tmp.*
+
+# Compiled files
+*.fs
 ```
