@@ -1,8 +1,32 @@
 ```
-# Kubernetes/Docker related
-*.yaml
-*.yml
+# Compiled and build artifacts
+*.mex*
+*.o
+*.obj
+*.so
+*.dll
+*.exe
+*.out
 
-# Keep the generated deployment file out of version control
-nginx-deployment-*.yaml
+# Dependencies
+.mlm
+.matlab/
+octave-workspace
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# MATLAB specific
+*.fig
+*.mat
+*.mexw64
+*.mexa64
+*.mexmaci64
+*.mexmaca64
 ```
