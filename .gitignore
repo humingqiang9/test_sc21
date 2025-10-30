@@ -1,39 +1,4 @@
 ```
-# Script files
-*.sh
-
-# Temporary and backup files
-*.tmp
-*~
-.swp
-.swo
-
-# Logs
-*.log
-
-# Environment files
-.env
-.env.local
-*.env.*
-
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-env/
-venv/
-.venv/
-.venv/
-.ENV/
-.ENV.local/
-
-# Build directories
-build/
-dist/
+# Configuration files
+*.xml
 ```
