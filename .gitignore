@@ -1,28 +1,47 @@
-```rust
+```
+# Protocol buffer files
+*.pb.go
+*.pb.js
+*.pb.ts
+*.proto.backup
+*.proto.orig
+*.proto.rej
+
 # Compiled and build artifacts
+*.pyc
+__pycache__/
 *.o
 *.obj
-*.exe
-*.dll
-*.so
-*.a
-*.out
+dist/
+build/
+target/
 
 # Dependencies
-target/
-Cargo.lock
+.venv/
+venv/
+node_modules/
+.pip/
+.mypy_cache/
+.pytest_cache/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
-
-# Editors
-.vscode/
-.idea/
+*.swo
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
