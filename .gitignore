@@ -1,8 +1,26 @@
 ```
-# HTML files (if they are generated/temporary)
-*.html
+# Temporary PHP files
+*.php~
 
-# Temp files
+# Random temporary files
+*random_name_*.php
+*random_filename*
+
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
 ```
