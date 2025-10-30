@@ -1,1 +1,45 @@
-Nothing should be ignored since only a single Haskell source file (`mergeLists.hs`) was added, and no build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build artifacts
+*.o
+*.obj
+*.out
+build/
+dist/
+
+# Dependencies
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+.Python
+.pytest_cache/
+.mypy_cache/
+
+# System files
+.DS_Store
+Thumbs.db
+*~
+.DS_Store?
+ehthumbs.db
+Icon?
+```
