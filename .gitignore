@@ -1,5 +1,1 @@
-```
-# Temporary SQL files
-*.sql
-!insert_users.sql
-```
+Nothing to output - the added files are markdown files (.md) which are source/config files and should not be ignored.
