@@ -1,4 +1,5 @@
-```
-# CI/CD
-.github/
+(book_1234.json is a source/config file, not a build artifact, dependency, or temp file - no ignores needed)
+
+```json
+
 ```
