@@ -1,1 +1,1 @@
-Nothing needs to be added to .gitignore for this change list, as it only contains a Vue component file (LoginForm_8372.vue) which is source code and should be tracked.
+Nothing to output - the change list contains only a source code file (.hs) and no build artifacts, dependencies, or temp files that need to be ignored.
