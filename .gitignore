@@ -1,1 +1,39 @@
-Nothing should be ignored since the added files are source code files (.ml files) and there are no build artifacts, dependencies, or temporary files in the changes.
+```
+# Rust build artifacts
+**/*.rs.bk
+target/
+Cargo.lock
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.out
+
+# Dependencies
+Cargo.lock
+vendor/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+*.env.*
+```
