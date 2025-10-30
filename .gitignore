@@ -1,67 +1,44 @@
 ```
-# Compiled and build artifacts
-*.pyc
-__pycache__/
+# Temporary files
+*.tmp
+tmp.*
+
+# Haskell specific
+*.hi
 *.o
-*.obj
-dist/
-build/
-target/
+*.dyn_o
+*.so
+*.dll
+*.prof
+*.vix
+*.tix
+*.mix
+*.cache
+*.o-boot
+*.hi-boot
 
 # Dependencies
-.venv/
-venv/
-node_modules/
-.julia/
-.zig/
-.mypy_cache/
-.pytest_cache/
+.cabal-sandbox/
+cabal-dev/
+dist/
+dist-newstyle/
+.stack-work/
 
-# Logs and temp files
-*.log
-*.tmp
+# Editor/IDE
+.vscode/
+.idea/
 *.swp
 *.swo
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
 
 # Environment
 .env
 .env.local
-.env.*
-
-# Editors
-.vscode/
-.idea/
-
-# System files
-.DS_Store
-Thumbs.db
-
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Common compressed files
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+*.env.*
 ```
