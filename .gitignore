@@ -1,4 +1,48 @@
 ```
+# GraphQL schema files
+*.graphql
+*.gql
+
+# Dependencies
+node_modules/
+
 # Compiled and build artifacts
-*.r
+dist/
+build/
+target/
+
+# Python specific
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python virtual environments
+venv/
+.venv/
 ```
