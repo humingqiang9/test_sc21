@@ -1,8 +1,22 @@
 ```
-# HTML files (if they are generated/temporary)
-*.html
+# PowerShell session files
+*.ps1
 
-# Temp files
+# Logs and temp files
+*.log
 *.tmp
-*.temp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
