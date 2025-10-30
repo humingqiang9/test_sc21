@@ -1,1 +1,25 @@
-Nothing to ignore - the added file '6dws2or8sw.py' is a Python source file and should be tracked in the repository. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+# Zig build artifacts and temp files
+zig-temp/
+*.bin
+*.tar.xz
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+
+# Logs
+*.log
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
