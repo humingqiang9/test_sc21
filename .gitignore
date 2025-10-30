@@ -1,1 +1,31 @@
-(date-format.pipe.ts is a source file, no build artifacts, dependencies, or temp files in the changes, so output nothing)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.mod
+*.exe
+*.out
+
+# Dependencies
+.julia/
+*.tmp
+
+# Logs and temp files
+*.log
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build directories
+build/
+dist/
+target/
+```
