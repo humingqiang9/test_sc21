@@ -1,8 +1,12 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
+# Temporary/Generated Groovy files
+*.groovy
 
-# Protobuf files
-*.proto
+# Logs and temp files
+*.tmp
+*.log
+
+# Editors
+.vscode/
+.idea/
 ```
