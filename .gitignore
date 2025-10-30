@@ -1,4 +1,4 @@
 ```
-# Generated Nim files
-*.nim
+# Compiled and build artifacts
+*.fs
 ```
