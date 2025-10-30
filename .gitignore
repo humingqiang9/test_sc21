@@ -1,1 +1,10 @@
-Nothing to output - the added file 'flask_app_328zu1od.py' is a source code file and should not be ignored.
+```
+# Temporary files
+*.tmp
+tmp.*
+
+# Environment files
+.env
+.env.local
+*.env.*
+```
