@@ -1,29 +1,43 @@
 ```
-# Environment files
+# Temporary JSON files
+*.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# Backup/backup files
-*.bak
-*.backup
-*.old
-*.orig
-*.save
-*~
+# Logs
+*.log
 
-# Temporary files
-*.tmp
-*.temp
+# Editors
+.vscode/
+.idea/
 *.swp
 *.swo
 
-# PHP-specific
-*.php~
-*.php.bak
-*.php.backup
+# Dependencies
+node_modules/
+venv/
+.venv/
+pip-log.txt
+pipenv.lock
 
-# System files
+# Build artifacts
+build/
+dist/
+*.egg-info/
+coverage/
+htmlcov/
+.coverage
+
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
