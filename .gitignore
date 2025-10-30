@@ -1,18 +1,1 @@
-```
-# LaTeX build artifacts
-*.aux
-*.log
-*.toc
-*.lof
-*.lot
-*.out
-*.bbl
-*.blg
-*.idx
-*.ind
-*.ilg
-*.fls
-*.fdb_latexmk
-*.synctex.gz
-*.pdf
-```
+Nothing to output - the added file 'greeting_module.ex' is a source code file (.ex extension suggests Elixir) and no build artifacts, dependencies, or temporary files are present in the changes.
