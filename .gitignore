@@ -1,3 +1,5 @@
-```toml
-
+```
+# VBA/Excel files
+*.bas
+*.vba
 ```
