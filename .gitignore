@@ -1,13 +1,8 @@
-```bash
-# Temporary shell scripts
-*.sh~
-
-# Logs and temp files
-*.tmp
-*.log
-
-# Environment
-.env
-.env.local
-*.env.*
+```
+# R-specific build artifacts and temp files
+*.RData
+*.Rhistory
+.Rproj.user/
+.Rapp.history
+.Rbuildignore
 ```
