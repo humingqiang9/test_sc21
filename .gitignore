@@ -3,15 +3,23 @@
 *.beam
 *.o
 *.obj
-ebin/
-_build/
-# Dependencies
-deps/
+
+# Erlang/OTP
+.eunit/
+.coverage/
+.erlang.cookie
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
 # Editors
 .vscode/
 .idea/
+
+# Environment
+.env
+.env.local
+*.env.*
 ```
