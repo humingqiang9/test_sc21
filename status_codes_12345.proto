@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+package status;
+
+// 定义状态码枚举
+enum StatusCode {
+  UNKNOWN = 0;           // 未知状态
+  SUCCESS = 200;         // 成功
+  BAD_REQUEST = 400;     // 请求错误
+  UNAUTHORIZED = 401;    // 未授权
+  FORBIDDEN = 403;       // 禁止访问
+  NOT_FOUND = 404;       // 未找到
+  INTERNAL_ERROR = 500;  // 内部错误
+  UNAVAILABLE = 503;     // 服务不可用
+  TIMEOUT = 504;         // 请求超时
+}
