@@ -1,6 +1,23 @@
 ```
-# SQL query files (if they are temporary/generated)
-*.sql
+# Compiled and build artifacts
+*.dart.js
+*.js
+*.map
+*.part.js
+*.dill
+*.packages
+*.flutter-plugins
+*.flutter-plugins-dependencies
+*.last_build_id
+*.env
+*.env.local
+*.env.*
+
+# Dependencies
+.pub/
+build/
+.dart_tool/
+.packages
 
 # Logs and temp files
 *.log
@@ -10,25 +27,15 @@
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# Dependencies
-node_modules/
-venv/
-.venv/
-__pycache__/
-.mypy_cache/
-.pytest_cache/
-dist/
-build/
-target/
-.gradle/
-
-# System files
+# OS generated files
 .DS_Store
 Thumbs.db
 ```
