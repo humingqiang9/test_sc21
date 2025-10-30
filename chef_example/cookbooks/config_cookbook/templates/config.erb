@@ -1,0 +1,15 @@
+# Arquivo de Configuração Gerado pelo Chef
+# Criado em: <%= Time.now %>
+
+[server_config]
+host = <%= @server_host || 'localhost' %>
+port = <%= @server_port || 8080 %>
+debug = <%= @debug || false %>
+
+[database_config]
+database_url = <%= @database_url || 'sqlite:///default.db' %>
+max_connections = <%= @max_connections || 10 %>
+
+[app_settings]
+app_name = <%= @app_name || 'MyApp' %>
+version = <%= @version || '1.0.0' %>
