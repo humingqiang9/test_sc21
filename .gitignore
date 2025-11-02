@@ -1,1 +1,7 @@
-(clean — output nothing)
+```
+# Terraform files
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+```
