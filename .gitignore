@@ -1,51 +1,25 @@
 ```
-# Compiled files
-*.class
-
 # Dependencies
 node_modules/
-venv/
-.venv/
-__pycache__/
-
-# Editors
-.vscode/
-.idea/
-
-# Logs
-*.log
 
 # Environment
 .env
 .env.local
-*.env.*
+.env.*
 
-# System files
+# Logs
+*.log
+
+# Editor
+.vscode/
+.idea/
+
+# OS
 .DS_Store
 Thumbs.db
 
-# Coverage
-coverage/
-htmlcov/
-.coverage
-
-# Build directories
+# Build artifacts
 dist/
 build/
-target/
-.gradle/
-
-# Python specific
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
-*.egg-info/
-
-# Java specific
-*.jar
-*.war
-*.ear
-*.class
+*.tmp
 ```
