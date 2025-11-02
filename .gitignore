@@ -1,1 +1,4 @@
-(todo-component-1234.jsx is a source file, so no .gitignore rules needed)
+```
+# Generated interfaces
+product_interface_*.ts
+```
