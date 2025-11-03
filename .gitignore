@@ -1,17 +1,26 @@
 ```
-# Environment and config files
-.env
-.env.local
-.env.*
+# Zig build artifacts
+zig-cache/
+zig-out/
+*.zig-cache
 
-# Logs and temporary files
+# Dependencies
+.zigmod/
+deps/
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
 
-# Backup/config files
-*~
-*.bak
-*.backup
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
