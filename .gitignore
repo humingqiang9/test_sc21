@@ -1,8 +1,1 @@
-```
-# Kubernetes/Docker related
-*.yaml
-*.yml
-
-# Keep the generated deployment file out of version control
-nginx-deployment-*.yaml
-```
+Nothing should be ignored based on the provided file changes. The added file `yvc60sn0b6wxjuk7.service.ts` appears to be a TypeScript source file, which should not be ignored.
