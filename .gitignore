@@ -1,1 +1,7 @@
-Nothing to ignore - the added files are TypeScript source files (.ts) which should be tracked in version control.
+```
+# Compiled Java class files
+*.class
+
+# Temporary Java source files
+*.java
+```
