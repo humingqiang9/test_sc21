@@ -1,3 +1,1 @@
-```zig
-
-```
+Nothing needs to be added to .gitignore for this change list. The file "Resultado.swift" is a source code file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
