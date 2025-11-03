@@ -1,1 +1,6 @@
-Nothing to ignore - the added file '6dws2or8sw.py' is a Python source file and should be tracked in the repository. No build artifacts, dependencies, or temporary files are present in the changes.
+```
+*.tmp
+*.swp
+*.log
+tmp.*.kt
+```
