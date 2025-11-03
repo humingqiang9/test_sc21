@@ -1,14 +1,25 @@
-```bash
-# Temporary shell scripts
-*.sh~
+```
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.swo
+
+# Dependencies
+Packages/
+.build/
 
 # Logs and temp files
 *.log
 *.tmp
-*.swp
 
 # Environment
 .env
 .env.local
 *.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
 ```
