@@ -1,17 +1,92 @@
 ```
-# Environment and temp files
+# Temporary files
 *.tmp
+
+# Environment files
+.env
+.env.local
+.env.*
+
+# Logs
 *.log
 
-# User data files
-user_data_*.txt
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
 
-# Backup files
-*~
-*.bak
-*.backup
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node.js
+node_modules/
+
+# Build directories
+dist/
+build/
+target/
+
+# Virtual environments
+venv/
+.venv/
+env/
+.conda/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Compressed files
+*.zip
+*.gz
+*.tar
+*.tgz
+*.bz2
+*.xz
+*.7z
+*.rar
+*.zst
+*.lz4
+*.lzh
+*.cab
+*.arj
+*.rpm
+*.deb
+*.Z
+*.lz
+*.lzo
+*.tar.gz
+*.tar.bz2
+*.tar.xz
+*.tar.zst
+
+# Cache directories
+.mypy_cache/
+.pytest_cache/
+.gradle/
+.cargo/
+.npm/
+.yarn/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
 
 # OS generated files
+*.swp
+*~
 .DS_Store
+ehthumbs.db
+Icon?
 Thumbs.db
 ```
