@@ -1,4 +1,33 @@
 ```
-# Generated Nim files
-*.nim
+# Compiled and build artifacts
+*.swiftmodule
+*.swiftdo
+*.o
+*.obj
+
+# Dependencies
+.swift/
+Packages/
+.build/
+DerivedData/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# System files
+.DS_Store
+Thumbs.db
 ```
