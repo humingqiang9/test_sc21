@@ -1,7 +1,4 @@
 ```
-# SQL query files (if they are auto-generated)
-*.sql
-
-# If these are temporary/query cache files
-*query_*.sql
+# User data files
+user_data/
 ```
