@@ -1,5 +1,36 @@
 ```
-# Configuration files
-*.yml
-*.yaml
+# Erlang/OTP specific ignores
+*.beam
+*.app
+*.appup
+*.rel
+*.script
+*.boot
+*.plt
+.erlang.cookie
+ebin/
+_deps/
+_releases/
+
+# Common build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+rebar3/
+_build/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+Thumbs.db
 ```
