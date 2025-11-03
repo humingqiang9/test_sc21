@@ -1,21 +1,23 @@
 ```
-# .NET SDK and runtime files
-dotnet/
-
 # Compiled and build artifacts
-*.dll
+*.o
+*.obj
 *.exe
+*.dll
 *.so
 *.a
-*.obj
 *.out
-*.pdb
-*.ilk
 
 # Dependencies
-packages/
-lib/
-refs/
+target/
+vendor/
+node_modules/
+venv/
+.venv/
+__pycache__/
+*.egg-info/
+dist/
+build/
 
 # Logs and temp files
 *.log
@@ -31,59 +33,15 @@ refs/
 # Editors
 .vscode/
 .idea/
+*.swp
+*.swo
 
-# OS generated files
+# Rust specific
+Cargo.lock
+target/
+**/*.rs.bk
+
+# System files
 .DS_Store
 Thumbs.db
-
-# Build outputs
-bin/
-obj/
-out/
-_dist/
-_output/
-
-# Tools and runtime
-*.runtimeconfig.json
-*.deps.json
-testhost.dll
-vstest.console.dll
-
-# Localization files
-*.resources.dll
-
-# Temporary files
-*.tmp
-*.temp
-*.cache
-
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Compression artifacts (if any)
-*.zip
-*.gz
-*.tar
-*.tgz
-*.bz2
-*.xz
-*.7z
-*.rar
-*.zst
-*.lz4
-*.lzh
-*.cab
-*.arj
-*.rpm
-*.deb
-*.Z
-*.lz
-*.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
-
 ```
