@@ -1,5 +1,31 @@
 ```
-# Temporary SQL files
-*.sql
-!insert_users.sql
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Configuration files (if generated)
+*.ini
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+
+# Build artifacts
+dist/
+build/
+target/
 ```
