@@ -1,34 +1,24 @@
 ```
 # Compiled and build artifacts
-*.beam
 *.o
 *.obj
+*.out
 
-# Erlang/Elixir specific
-_ebuild/
-ebin/
+# Dependencies
+lib/
 deps/
-*.plt
-.erlang.cookie
+.crystal/
 
 # Logs and temp files
 *.log
 *.tmp
 *.swp
 
-# Environment
-.env
-.env.local
-*.env.*
-
 # Editors
 .vscode/
 .idea/
-*.swp
-*.swo
 
-# Coverage and testing
-.coverage
-coverage/
-eunit/
+# System files
+.DS_Store
+Thumbs.db
 ```
