@@ -1,5 +1,11 @@
 ```
-# Nim build artifacts
-*.nim
-.nim
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+memory_access
+memory_access_new
+
+# Temp files
+*.tmp
 ```
