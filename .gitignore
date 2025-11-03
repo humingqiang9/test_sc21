@@ -1,1 +1,4 @@
-Nothing needs to be added to .gitignore for this change list. The added file 'user_interface_7x9k2m.ts' is a TypeScript source file that should be tracked in version control, and there are no build artifacts, dependencies, or temporary files in the changes that would require ignoring.
+```
+# CI/CD
+.github/
+```
