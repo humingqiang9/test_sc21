@@ -1,17 +1,30 @@
 ```
 # Compiled and build artifacts
-*.beam
-*.o
-*.obj
-ebin/
-_build/
+*.nimble
+*.nims
+*.so
+*.dll
+*.exe
+*.out
+
 # Dependencies
-deps/
+.nimble/
+nimcache/
+
 # Logs and temp files
 *.log
 *.tmp
 *.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
 # Editors
 .vscode/
 .idea/
+
+# Generated files
+nombre_formateado_*.txt
 ```
