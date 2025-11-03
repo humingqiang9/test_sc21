@@ -1,4 +1,4 @@
 ```
-# Database migration files
-*.sql
+# Config files
+configmap.yaml
 ```
