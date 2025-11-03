@@ -1,5 +1,12 @@
 ```
-# Thrift generated files
-*.thrift.gen-*
-gen-*/
+# R plots and generated images
+Rplots.pdf
+*.png
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
 ```
