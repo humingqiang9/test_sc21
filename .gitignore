@@ -1,29 +1,26 @@
 ```
-# Environment
+# Environment files
 .env
 .env.local
-.env.*
+*.env.*
+
+# Configuration files (if they follow common patterns)
+*.ini
 
 # Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Editors
+.vscode/
+.idea/
 
 # System files
 .DS_Store
 Thumbs.db
 
-# Coverage reports
-coverage/
-htmlcov/
-.coverage
-
-# Editor/IDE files
-.vscode/
-.idea/
-*.swp
-*.swo
-
-# Dependency directories
+# Dependencies
 node_modules/
 venv/
 .venv/
@@ -69,4 +66,9 @@ target/
 *.tar.bz2
 *.tar.xz
 *.tar.zst
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
 ```
