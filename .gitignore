@@ -1,5 +1,1 @@
-```
-# VBA/Excel files
-*.bas
-*.vba
-```
+Nothing needs to be added to .gitignore for this change list, as it only contains a source code file (.pl - Perl file).
