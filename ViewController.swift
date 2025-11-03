@@ -1,0 +1,35 @@
+import UIKit
+
+class MyViewController: UIViewController {
+    
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        // Set up the view
+        self.view.backgroundColor = UIColor.white
+        self.title = "My View Controller"
+        
+        // Add a label as an example
+        let label = UILabel()
+        label.text = "Hello, iOS!"
+        label.textAlignment = .center
+        label.translatesAutoresizingMaskIntoConstraints = false
+        self.view.addSubview(label)
+        
+        // Set up constraints
+        NSLayoutConstraint.activate([
+            label.centerXAnchor.constraint(equalTo: self.view.centerXAnchor),
+            label.centerYAnchor.constraint(equalTo: self.view.centerYAnchor)
+        ])
+    }
+    
+    override func viewWillAppear(_ animated: Bool) {
+        super.viewWillAppear(animated)
+        // Additional setup before the view appears
+    }
+    
+    override func viewDidAppear(_ animated: Bool) {
+        super.viewDidAppear(animated)
+        // Actions after the view appears
+    }
+}
