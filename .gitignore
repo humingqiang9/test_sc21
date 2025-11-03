@@ -1,3 +1,23 @@
-(product_table_12345.md is a markdown file, which is a source/config file, so it should not be added to .gitignore)
+```
+# Compiled beam files
+*.beam
 
-(empty — output nothing)
+# Erlang specific
+.eunit/
+.erlang.cookie
+rebar3
+
+# Logs and temp files
+*.log
+*.tmp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+```
