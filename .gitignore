@@ -1,4 +1,1 @@
-```
-# Compiled and build artifacts
-*.css
-```
+Nothing to ignore - the added file 'square_function_abc123.fs' appears to be a source code file (F# script) and no build artifacts, dependencies, or temporary files are present in the changes.
