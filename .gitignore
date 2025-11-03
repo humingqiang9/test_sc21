@@ -1,1 +1,23 @@
-(lambda_function_12345.py and u5qp5wpgzl.py are source code files, and there are no build artifacts, dependencies, or temporary files in the changes)
+```
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
+
+# Dependencies
+.julia/
+.zig/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Editors
+.vim/
+.emacs.d/
+
+# System files
+.DS_Store
+Thumbs.db
+```
