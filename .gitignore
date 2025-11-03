@@ -1,14 +1,19 @@
 ```
-# Environment files
+# Compiled Python files
+*.pyc
+__pycache__/
+
+# Virtual environments
+venv/
+.venv/
 .env
 .env.local
 *.env.*
 
-# Configuration files (if generated)
-*.ini
-
-# Logs and temp files
+# Logs
 *.log
+
+# Temporary files
 *.tmp
 *.swp
 
@@ -16,31 +21,17 @@
 .vscode/
 .idea/
 
-# Dependencies
-node_modules/
-.venv/
-venv/
-__pycache__/
+# Coverage reports
+coverage/
+htmlcov/
+.coverage
+
+# Python cache
 .mypy_cache/
 .pytest_cache/
-pip-log.txt
-pipenv.lock
 
-# Build artifacts
+# Distribution artifacts
 dist/
 build/
-*.pyc
-*.pyo
-*.pyd
-*.so
 *.egg-info/
-.coverage
-htmlcov/
-coverage/
-target/
-.gradle/
-
-# OS generated files
-.DS_Store
-Thumbs.db
 ```
