@@ -1,4 +1,1 @@
-```
-# Compiled files
-*.m~
-```
+Nothing should be ignored since only a markdown file (.md) was added, which is a source/config file.
