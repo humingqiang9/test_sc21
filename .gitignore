@@ -1,5 +1,21 @@
 ```
-# Configuration files
-*.yaml
-*.yml
+# System files
+Thumbs.db
+.DS_Store
+
+# Environment files
+.env
+.env.local
+*.env.*
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+
+# PowerShell specific
+*.ps1
 ```
