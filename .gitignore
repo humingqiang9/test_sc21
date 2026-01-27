@@ -1,26 +1,3 @@
 ```
-# Compiled and build artifacts
-*.vcd
-*.vvp
-*.out
-*.bin
-*.obj
-*.o
-
-# Simulation and synthesis tools
-*.fst
-*.lxt
-*.lxt2
-*.vcd
-*.vpd
-*.fsdb
-*.shm
-DVEfiles/
-inter.vpd
-
-# Project specific temp files
-*.tmp
-*.log
-*.bak
-*.~
+*.xml
 ```
