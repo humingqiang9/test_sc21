@@ -1,1 +1,1 @@
-**/server_config_*.json
+Nothing needs to be added to .gitignore since only a single HTML file was added, which is a source file that should be tracked in version control.
