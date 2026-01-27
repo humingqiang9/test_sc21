@@ -1,28 +1,4 @@
 ```
-# Ruby specific
-*.gem
-*.rbc
-.bundle/
-InstalledFiles
-pkg/
-*.gemspec
-Gemfile.lock
-
-# Environment
-.env
-.env.local
-.env.*
-
-# Logs and temp files
-*.log
-*.tmp
-*.swp
-
-# Editors
-.vscode/
-.idea/
-
-# OS generated files
-.DS_Store
-Thumbs.db
+# Temporary form files
+form_*.txt
 ```
