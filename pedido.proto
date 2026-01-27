@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+message Pedido {
+  string id_pedido = 1;
+  string cliente = 2;
+  repeated string items = 3;
+  float total = 4;
+  string fecha = 5;
+  bool entregado = 6;
+}
