@@ -1,0 +1,15 @@
+servers = [
+    "192.168.1.10",
+    "192.168.1.11",
+    "192.168.1.12"
+]
+
+ports = [8080, 8081, 8082]
+
+[[server_groups]]
+name = "production"
+addresses = ["10.0.1.1", "10.0.1.2"]
+
+[[server_groups]]
+name = "development"
+addresses = ["10.0.2.1", "10.0.2.2"]
