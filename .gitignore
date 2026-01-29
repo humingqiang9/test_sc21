@@ -1,10 +1,33 @@
 ```
-# Temporary shell scripts
-*.sh.swp
-*.sh~
-*.tmp
+# Compiled and build artifacts
+*.o
+*.obj
+*.out
 
-# Logs and temporary files
+# Dependencies
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Logs and temp files
 *.log
 *.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+*.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Build directories
+dist/
+build/
+target/
 ```
