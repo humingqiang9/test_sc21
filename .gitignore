@@ -1,12 +1,4 @@
 ```
-# Temporary files
-*.tmp
-tmp.*
-
-# Markdown temporary files
-*.md.swp
-*.md~
-
-# Random temporary markdown files
-tmp.*.md
+# Generated from file changes
+*.json
 ```
