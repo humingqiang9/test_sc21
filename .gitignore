@@ -1,4 +1,1 @@
-```
-# Generated from file changes
-*.json
-```
+Nothing should be ignored based on the provided file changes. The only added file is a Solidity source code file (.sol), which is a source code file that should not be ignored. There are no build artifacts, dependencies, temporary files, or other items that need to be added to .gitignore.
